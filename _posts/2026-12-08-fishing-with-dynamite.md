@@ -19,10 +19,10 @@ These are the big highlights. I have been having a lot of fun and can't count th
 
 I have captured a radio transmission from a satellite passing over then I made a 3d scanner from my raspberry pi, then I 3d modeled 10 acres of land and started designing a house to build on it. Most of this was done while cooking dinner or the 20 minutes before sleeping as I play on my phone.
 
+That's why this website is back up. I'm thankful for the ease at which these AI tools have allowed me to do fun stuff. I'm trying to forget how things worked pre-ai tools. I'm learning new things now.
+
 ![Meteor satellite capture](/assets/images/2026-12-meteor-first-capture.jpg)
 
 ![3D scan](/assets/images/2026-12-laser-scan.png)
 
 ![Elk property 3D model](/assets/images/2026-12-elk-property-3d.jpg)
-
-That's why this website is back up. I'm thankful for the ease at which these AI tools have allowed me to do fun stuff. I'm trying to forget how things worked pre-ai tools. I'm learning new things now.
