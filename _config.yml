@@ -2,8 +2,7 @@ title: Cagney Moreau
 description: "I like building things, measuring things, and getting excited about new possibilities."
 url: "https://cagneyamoreau.com"
 baseurl: ""
-author:
-  name: Cagney Moreau
+author: Cagney Moreau
 
 theme: minima
 plugins:

@@ -31,9 +31,11 @@ Before AI when I reviewed code and it was always a task to litigate why I wanted
 
 The engineering now is almost exclusively at the architecture level and language level. In other words, the bits of micro have now been replaced by the files or classes of macro. I have a personal coding standard that I keep. It explains how to handle each situation micro or macro. These standards define my tools. I'll give you some quick examples of my before and after AI coding techniques.
 
-The first is how I used to check that there are essentially none or minimal include statements at layer level. Of course I'm injecting. Before, I would often just glance at the includes. Now I have a directory graph tool. This is the macro view and is a smaller piece of the question on what are the size and shape of my parts and how do they connect? It's more convenient because I can just scan a codebase without opening files. This also still needs to flow into a compile-ish time error which I haven't done yet.
+The first example is how I used to check that there are essentially none or minimal include statements at layer level. Of course I'm injecting. Before, I would often just glance at the includes. Now I have a directory graph tool. This is the macro view and is a smaller piece of the question on what are the size and shape of my parts and how do they connect? It's more convenient because I can just scan a codebase without opening files. This also still needs to flow into a compile-ish time error which I haven't done yet.
 
-The second is processor time sharing. On single-core firmware, what does a thread buy you? Frequently complexity with little advantage. So instead the transition from business logic to RTOS you use this API instead of handling threads. Single context so avoids context stacking. Forces dev or AI to characterize their inputs. Then fails build if it doesn't work. Easy for AI to measure and test against.
+![Folder graph of the Access Wizard codebase](/assets/images/2026-12-hammer-folder-graph.png)
+
+The second example is processor time sharing. On single-core firmware, what does a thread buy you? Frequently complexity with little advantage. So instead the transition from business logic to RTOS you use this API instead of handling threads. Single context so avoids context stacking. Forces dev or AI to characterize their inputs. Then fails build if it doesn't work. Easy for AI to measure and test against.
 
 ```cpp
 // Each job registers for run time and makes a promise
