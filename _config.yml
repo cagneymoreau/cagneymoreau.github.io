@@ -27,3 +27,6 @@ minima:
 exclude:
   - README.md
   - _drafts
+
+# Cloudflare Web Analytics site token (visitor counts, no cookies).
+cloudflare_analytics: "73e3b73d2b87436fab84ccd0e0292dfd"
