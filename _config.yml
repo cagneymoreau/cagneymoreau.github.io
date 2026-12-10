@@ -15,7 +15,11 @@ permalink: /:year/:title/
 
 header_pages:
   - writing.md
+  - work.md
   - about.md
+
+github_username: cagneymoreau
+# linkedin_username: fill in once the profile exists
 
 minima:
   social_links: []

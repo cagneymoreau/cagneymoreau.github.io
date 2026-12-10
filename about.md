@@ -16,4 +16,6 @@ Lately I've been focused on improving how I work and on understanding systems, b
 
 When I'm not at a desk or a workbench, you'll find me on a bike, outdoors somewhere, or in the garden. I like growing food, cooking from scratch, and always having a project, book or new idea in the works.
 
+In 2026 I started [Spokane Online Sales](https://spokaneonlinesalesllc.com), where I design and build gate access and vehicle detection products. I also take contract work: see [Work with me](/work/).
+
 **Contact:** [cagneyamoreau@gmail.com](mailto:cagneyamoreau@gmail.com) · [GitHub](https://github.com/cagneymoreau)
